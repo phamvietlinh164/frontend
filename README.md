@@ -33,6 +33,15 @@ npm run dev                                  # SPA on http://localhost:5173
 Open **http://localhost:5173**. Vite proxies `/api` to the backend; point it
 elsewhere with `VITE_API_TARGET` (default `http://localhost:8080`).
 
+> **Port already in use?** If `5173` is taken, Vite automatically falls back to
+> the next free port — just open the URL it prints. To force a specific one:
+> `npm run dev -- --port 5174`. And if you started the backend on a non-default
+> port (e.g. `BACKEND_PORT=8081`), point the proxy at it so `/api` resolves:
+>
+> ```bash
+> VITE_API_TARGET=http://localhost:8081 npm run dev
+> ```
+
 **Prerequisites:** Node 20 LTS recommended (`.nvmrc`); Node 18+ works (Vite 5).
 The frontend is not containerised — in production it is served as static files on
 S3 + CloudFront (see [`ARCHITECTURE.md`](ARCHITECTURE.md#deployment-topology)).
