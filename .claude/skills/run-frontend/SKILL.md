@@ -32,10 +32,10 @@ npm run preview     # serve the production build locally
 ## Running the backend it talks to
 
 The frontend is not containerised. Start the backend (db + API) from the
-**parent** folder (holds `docker-compose.yml`), then run the dev server here:
+**backend repo** (holds `docker-compose.yml`), then run the dev server here:
 
 ```bash
-cd .. && docker compose up --build    # db + backend, API on :8080
-# then, in this folder:
+docker compose up --build             # in the backend repo: db + backend, API on :8080
+# then, in this repo:
 npm run dev                           # SPA on http://localhost:5173
 ```

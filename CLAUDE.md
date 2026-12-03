@@ -28,7 +28,7 @@ npm run test:coverage
 ```
 
 Node 20 LTS recommended (`.nvmrc`); Node 18+ works (Vite 5). Run the frontend
-locally with `npm run dev`; the backend (db + API) runs from the parent folder via
+locally with `npm run dev`; the backend (db + API) runs from the backend repo via
 `docker compose up --build`. The frontend is not containerised — in production it
 is served as static files on S3 + CloudFront.
 

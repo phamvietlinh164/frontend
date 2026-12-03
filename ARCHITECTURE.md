@@ -41,7 +41,7 @@ environments.
 
 - **Local development.** `npm run dev` serves the SPA on `:5173` and Vite's dev
   server proxies `/api` to the Go API on `localhost:8080` (the backend is run with
-  `docker compose up` from the parent folder). Vite also serves `index.html` for
+  `docker compose up` from the backend repo). Vite also serves `index.html` for
   client routes, so deep links and refresh work in dev.
 - **Static frontend on S3 + CloudFront (production).** The Vite build (`dist/`) is
   uploaded to a **private** S3 bucket; CloudFront sits in front as CDN + TLS.

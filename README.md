@@ -19,14 +19,13 @@ deep-linkable routing.
 ## Quick start
 
 The frontend runs locally with Vite's dev server. It needs the backend reachable
-on `:8080` — start that first from the parent folder:
+on `:8080` — start that first from the separate backend repo:
 
 ```bash
-# 1. db + backend
-cd ..                                        # repository's parent folder (has docker-compose.yml)
+# 1. db + backend (in the backend repo, which ships docker-compose.yml)
 docker compose up --build                    # API on :8080
 
-# 2. frontend dev server (in this folder, another terminal)
+# 2. frontend dev server (in this repo, another terminal)
 npm install
 npm run dev                                  # SPA on http://localhost:5173
 ```
@@ -68,8 +67,8 @@ npm run build         # production build (tsc --noEmit && vite build -> dist/)
 
 Tests cover the API client (`src/lib/api.test.ts`) and the key components
 (`Badges`, `ImportResults`, `SearchBar`, `AssetDetails`) — rendering,
-interactions and loading/empty/error states. The parent folder's `Makefile` wraps
-these: `make frontend-test`.
+interactions and loading/empty/error states. Run them directly with `npm test` and
+`npm run build` (listed above).
 
 ---
 
